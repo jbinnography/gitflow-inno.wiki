@@ -3,7 +3,7 @@ git-flow Innography Edition is a collection of Git extensions to provide high-le
 repository operations for Vincent Driessen's [branching model](http://nvie.com/posts/a-successful-git-branching-model/).  
 The Innography Edition adds more functionality to the existing git-flow and several of 
 the internal commands have been rewritten to speed up the software and more closely
-match the . 
+match the workflow of our software engineering team. 
 
 ## Installing git-flow
 
