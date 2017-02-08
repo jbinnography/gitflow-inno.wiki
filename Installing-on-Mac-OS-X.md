@@ -1,39 +1,20 @@
 # Installing on Mac OS X
 
-## Homebrew
-
-Easy as Homebrew itself is:
-
-### Stable release
-    brew install git-flow-avh
-
-### Development release
-    brew install git-flow-avh --HEAD
-
-### Post installation setup
-As per version 1.7.0 there is no need for any post installation setup.
-If you upgraded from an earlier version you can remove `export FLAGS_GETOPT_CMD="$(brew --prefix gnu-getopt)/bin/getopt"` 
-from the file `~/.gitflow_export`.
-
-For git-flow prior to 1.7.0
-
-Create a `~/.gitflow_export` with the content `export FLAGS_GETOPT_CMD="$(brew --prefix gnu-getopt)/bin/getopt"`.
-
 ## wget
 
-Even using wget its a one line effort.
+Using wget its a one line effort.
 
 ### Stable release
-    wget --no-check-certificate -q -O - https://github.com/petervanderdoes/gitflow-avh/raw/develop/contrib/gitflow-installer.sh install stable| sudo bash
+    wget --no-check-certificate -q -O - https://github.com/jbinnography/gitflow-inno/raw/develop/contrib/gitflow-installer.sh install stable| sudo bash
 
 ### Development release
-    wget --no-check-certificate -q -O - https://github.com/petervanderdoes/gitflow-avh/raw/develop/contrib/gitflow-installer.sh install develop| sudo bash
+    wget --no-check-certificate -q -O - https://github.com/jbinnography/gitflow-inno/raw/develop/contrib/gitflow-installer.sh install develop| sudo bash
 
 ## curl
 
 wget: command not found?  curl is only two.  (Note that URL is where the above URL currently redirects.)
 
-    curl https://raw.github.com/petervanderdoes/gitflow-avh/develop/contrib/gitflow-installer.sh > gitflow-installer.sh
+    curl https://raw.github.com/jbinnography/gitflow-inno/develop/contrib/gitflow-installer.sh > gitflow-installer.sh
     chmod a+x gitflow-installer.sh
 
 ### Stable release

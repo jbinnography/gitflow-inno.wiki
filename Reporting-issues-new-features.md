@@ -9,7 +9,7 @@ these guidelines.
   with `RFC: `
 
 * If the issue doesn't relate to the production release, provide the full
-  version number of git-flow AVH Edition. You can see the version by
+  version number of git-flow Innography Edition. You can see the version by
   typing `git flow version`
 
 * Try to as specific as possible in the description of the issue.

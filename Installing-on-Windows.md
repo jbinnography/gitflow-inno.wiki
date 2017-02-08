@@ -21,7 +21,7 @@ during installation).
 You can either install a stable version or the developer version, simply run 
 this command from a Cygwin shell in your `$HOME` and replace <state> with either stable or develop
 
-	$ wget -q -O - --no-check-certificate https://raw.github.com/petervanderdoes/gitflow/develop/contrib/gitflow-installer.sh install <state> | bash
+	$ wget -q -O - --no-check-certificate https://raw.github.com/jbinnography/gitflow-inno/develop/contrib/gitflow-installer.sh install <state> | bash
 
 If you get the error "flags: FATAL unable to determine getopt version" error after 
 
@@ -42,7 +42,7 @@ Download the [getopt archive](http://bit.ly/T5ZMHE) which I created. Extract the
 Open the GitHub for Windows Git Shell and check that you are in the GitHub root directory e.g. `C:\GitHub>`
 Clone the GitFlow folder with 
 
-	C:\GitHub> git clone --recursive git://github.com/petervanderdoes/gitflow.git
+	C:\GitHub> git clone --recursive git://github.com/jbinnography/gitflow-inno.git
 
 This will clone the GitFlow code into a new `gitflow` folder in your GitHub directory. You can select a different location if you prefer or you can remove the GitFlow clone later.
 

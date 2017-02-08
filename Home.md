@@ -1,16 +1,17 @@
-# What is git-flow AVH Edition
-git-flow AVH Edition is a collection of Git extensions to provide high-level 
+# What is git-flow Innography Edition
+git-flow Innography Edition is a collection of Git extensions to provide high-level 
 repository operations for Vincent Driessen's [branching model](http://nvie.com/posts/a-successful-git-branching-model/).  
-The AVH Edition adds more functionality to the existing git-flow and several of 
-the internal commands have been rewritten to speed up the software. 
+The Innography Edition adds more functionality to the existing git-flow and several of 
+the internal commands have been rewritten to speed up the software and more closely
+match the . 
 
 ## Installing git-flow
 
-* [Linux](https://github.com/jbinnography/gitflow-avh/wiki/Installing-on-Linux,-Unix,-etc.) (and Unix, etc.)
-* [BSD](https://github.com/jbinnography/gitflow-avh/wiki/Installing-on-BSD-systems)
-* [Mac OS X](https://github.com/jbinnography/gitflow-avh/wiki/Installing-on-Mac-OS-X)
-* [Manual installation](https://github.com/jbinnography/gitflow-avh/wiki/Installing-manually)
-* [Windows](https://github.com/jbinnography/gitflow-avh/wiki/Installing-on-Windows)
+* [Linux](https://github.com/jbinnography/gitflow-inno/wiki/Installing-on-Linux,-Unix,-etc.) (and Unix, etc.)
+* [BSD](https://github.com/jbinnography/gitflow-inno/wiki/Installing-on-BSD-systems)
+* [Mac OS X](https://github.com/jbinnography/gitflow-inno/wiki/Installing-on-Mac-OS-X)
+* [Manual installation](https://github.com/jbinnography/gitflow-inno/wiki/Installing-manually)
+* [Windows](https://github.com/jbinnography/gitflow-inno/wiki/Installing-on-Windows)
 
 ## Reference
 * [General](https://github.com/jbinnography/gitflow/wiki/Reference:-General) An overview of general commands, like shortcuts.
@@ -26,15 +27,15 @@ the internal commands have been rewritten to speed up the software.
 * [Hooks and Filters](https://github.com/jbinnography/gitflow/wiki/Reference:-Hooks-and-Filters)
 
 ## Frequently Asked Questions
-Visit the [FAQ Page](https://github.com/jbinnography/gitflow-avh/wiki/FAQ).
+Visit the [FAQ Page](https://github.com/jbinnography/gitflow-inno/wiki/FAQ).
 
 ## Contributing
-If you want to contribute to git-flow AVH edition there are some easy ways to 
+If you want to contribute to git-flow Innography edition there are some easy ways to 
 help out.
 
 The most important and easiest way to contribute is by using the 
-software and [reporting](https://github.com/jbinnography/gitflow-avh/issues) any issues you encounter or if you would like to see a 
-new feature suggest it here at [github](https://github.com/jbinnography/gitflow-avh/issues).
+software and [reporting](https://github.com/jbinnography/gitflow-inno/issues) any issues you encounter or if you would like to see a 
+new feature suggest it here at [github](https://github.com/jbinnography/gitflow-inno/issues).
 
 You can also help us out by coding bugfixes and/or new features.
 
@@ -44,5 +45,5 @@ some existing code, it's best to discuss this before coding.
 ### Guidelines
 We have set up some simple guidelines and policies to keep things simple and 
 streamlined.
-* [Reporting issues/new features](https://github.com/jbinnography/gitflow-avh/wiki/Reporting-issues-new-features)
-* [Coding guidelines](https://github.com/jbinnography/gitflow-avh/wiki/Coding-guidelines)
+* [Reporting issues/new features](https://github.com/jbinnography/gitflow-inno/wiki/Reporting-issues-new-features)
+* [Coding guidelines](https://github.com/jbinnography/gitflow-inno/wiki/Coding-guidelines)

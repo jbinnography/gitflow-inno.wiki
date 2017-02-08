@@ -2,7 +2,7 @@
 
 If you prefer a manual installation, please use the following instructions:
 
-	$ git clone git://github.com/petervanderdoes/gitflow.git
+	$ git clone git://github.com/jbinnography/gitflow-inno.git
 
 Then, you can install git-flow, using:
 
